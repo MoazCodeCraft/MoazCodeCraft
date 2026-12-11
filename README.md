@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @MoazCodeCraft
-- 👀 I’m interested in web development and programming 
+- 👀 I’m interested in AI/ ML challenges
 - 🌱 I’m currently learning Bs computer science 
-- 📫 How to reach me 03447371358
+- 📫 How to reach me 03264301159
 - moazbinzafar2@gmail.com
 
 <!---
